@@ -1,0 +1,5 @@
+.scratch/
+captures/
+.DS_Store
+*.raw
+*.wav
